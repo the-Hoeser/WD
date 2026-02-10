@@ -1,0 +1,85 @@
+<!DOCTYPE html>
+<html>
+<head>
+    <title>Types of CSS</title>
+
+    <link rel="stylesheet" href="style.css">
+
+    <style>
+        .internal {
+            border-left: 6px solid green;
+            background-color: #eaffea;
+        }
+
+        .internal h2 {
+            color: green;
+        }
+
+        .internal p {
+            font-size: 15px;
+        }
+
+        .syntax {
+            background-color: #f7f7f7;
+            padding: 10px;
+            font-family: monospace;
+            margin-top: 10px;
+        }
+    </style>
+</head>
+
+<body>
+
+<div class="container">
+
+    <div class="box">
+        <h1 style="text-align:center; color:red;">
+            Types of CSS
+        </h1>
+        <p style="text-align:center;">
+            This heading uses Inline CSS
+        </p>
+    </div>
+
+    <div class="box" style="border-left:6px solid red; background-color:#ffecec;">
+        <h2 style="color:red;">Inline CSS</h2>
+        <p>
+            Inline CSS is used to apply styles directly to a single HTML element.
+            It has the highest priority among all CSS types.
+        </p>
+
+        <div class="syntax">
+            &lt;tag style="property:value;"&gt;Content&lt;/tag&gt;
+        </div>
+    </div>
+
+    <div class="box internal">
+        <h2>Internal CSS</h2>
+        <p>
+            Internal CSS is written inside the &lt;style&gt; tag in the &lt;head&gt;
+            section of an HTML document and is used to style a single webpage.
+        </p>
+
+        <div class="syntax">
+            &lt;style&gt;<br>
+            selector { property: value; }<br>
+            &lt;/style&gt;
+        </div>
+    </div>
+
+    <div class="box external">
+        <h2>External CSS</h2>
+        <p>
+            External CSS is written in a separate .css file and linked to HTML.
+            It is mainly used to style multiple webpages consistently.
+        </p>
+
+        <div class="syntax">
+            &lt;link rel="stylesheet" href="style.css"&gt;
+        </div>
+    </div>
+
+</div>
+
+</body>
+</html>

@@ -1,0 +1,30 @@
+body {
+    font-family: Arial, sans-serif;
+    background-color: #f0f0f0;
+}
+
+.container {
+    width: 75%;
+    margin: 20px auto;
+}
+
+.box {
+    background-color: white;
+    padding: 15px;
+    margin-bottom: 20px;
+    border-radius: 5px;
+}
+
+.external {
+    border-left: 6px solid #1e90ff;
+    background-color: #eaf3ff;
+}
+
+.external h2 {
+    color: #1e90ff;
+}
+
+.external p {
+    font-size: 15px;
+    color: #333;
+}
